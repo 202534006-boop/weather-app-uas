@@ -1,0 +1,31 @@
+
+[
+    {
+        "city": "Malang",
+        "temperature": 27,
+        "condition": "Berawan",
+        "humidity": 75,
+        "wind_speed": 10
+    },
+    {
+        "city": "Makassar",
+        "temperature": 31,
+        "condition": "Cerah",
+        "humidity": 65,
+        "wind_speed": 12
+    },
+    {
+        "city": "Jakarta",
+        "temperature": 32,
+        "condition": "Panas",
+        "humidity": 70,
+        "wind_speed": 8
+    },
+    {
+        "city": "Surabaya",
+        "temperature": 33,
+        "condition": "Cerah",
+        "humidity": 60,
+        "wind_speed": 11
+    }
+]
